@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "tailwind-scrollbar-hide/v4";
+/* @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap'); */
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+}
+
+.scroll-custom {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #2563eb #e5e7eb; /* thumb, track */
+}
+
+/* Chrome, Edge, Safari */
+.scroll-custom::-webkit-scrollbar {
+  height: 8px; /* horizontal scrollbar tinggi */
+}
+.scroll-custom::-webkit-scrollbar-track {
+  background: #e5e7eb; /* track abu-abu */
+  border-radius: 9999px;
+}
+.scroll-custom::-webkit-scrollbar-thumb {
+  background: #2563eb; /* thumb biru */
+  border-radius: 9999px;
+}
+.scroll-custom::-webkit-scrollbar-thumb:hover {
+  background: #1d4ed8; /* lebih gelap pas hover */
+}
